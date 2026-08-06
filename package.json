@@ -1,0 +1,14 @@
+{
+  "name": "spy-ny-open-paper-bot-75-percent-stop",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous SPY NY Open strategy runner with a 75 percent range-depth stop for Alpaca Paper Trading",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check api/tradingview.js && node --check api/run.js && node --check api/health.js && node --check lib/alpaca.js && node --check lib/bot.js && node --check lib/strategy.js && node --check lib/autonomous.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
